@@ -1,7 +1,7 @@
 # LUSITANA CLEAN S.R.L. — Active Jobs
 
 - **CIF/CUI:** `39167242`
-- **Last updated:** 2026-12-13 20:57 UTC
+- **Last updated:** 2026-12-15 00:38 UTC
 - **Active jobs found:** 0
 
 _No active job postings currently found on ANOFM, eJobs, or jobRapid._
